@@ -201,4 +201,4 @@ Melalui penerapan responsive dan adaptive layout, aplikasi dirancang agar dapat 
 
 ## J. Penggunaan AI
 
-AI digunakan sebagai alat bantu dalam memahami materi serta menyusun dokumentasi README. Setiap bagian program dipelajari dan diuji kembali agar sesuai dengan spesifikasi tugas.
+AI digunakan sebagai alat bantu dalam memahami materi serta menyusun dokumentasi README. Setiap bagian program yang error dilakukan perbaikandan diuji kembali agar sesuai dengan spesifikasi tugas.
